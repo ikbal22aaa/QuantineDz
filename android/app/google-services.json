@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "770817981251",
+    "project_id": "quantinedz",
+    "storage_bucket": "quantinedz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:770817981251:android:9461437ca2104edb968df6",
+        "android_client_info": {
+          "package_name": "com.cantineuniv.cantine_universitaire"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJEYWuYd9CkoIROvT7hakyDqrzkICUZxs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
